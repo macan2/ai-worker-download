@@ -1,6 +1,6 @@
 # AI Worker 설치 파일 (Windows x64)
 
-**[AI-Worker-Setup-0.1.2.exe 받기](https://github.com/macan2/ai-worker-download/releases/download/v0.1.2/AI-Worker-Setup-0.1.2.exe)**
+**[AI-Worker-Setup-0.1.3.exe 받기](https://github.com/macan2/ai-worker-download/releases/download/v0.1.3/AI-Worker-Setup-0.1.3.exe)**
 
 1. 켜져 있는 AI Worker 가 있으면 끄고, 받은 파일을 실행합니다.
 2. 서명이 없어 "Windows의 PC 보호" 창이 뜰 수 있습니다. 아래 값이 맞는지 확인한 뒤 **추가 정보 → 실행**을 누릅니다.
@@ -9,7 +9,7 @@
 파일 확인 (PowerShell):
 
 ```powershell
-Get-FileHash .\AI-Worker-Setup-0.1.2.exe
+Get-FileHash .\AI-Worker-Setup-0.1.3.exe
 ```
 
-SHA256: `A813874F7B7AD942B6D0B4FE776D5B9633DE604AE96F7ED0E65D964E5E613C60`
+SHA256: `C338F972822AC43AE233D9FF6601419472B59FBDC81F74F5D3C6A8BDA77A958C`
